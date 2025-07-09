@@ -55,19 +55,21 @@ python -m http.server
 屏幕上应该会出现一个地址，如`localhost:8080`
 在浏览器打开这个地址，您可以看到`index.html`渲染后的效果
 
-#### 附加内容
+---
+
+## 附加内容
 如果您需要在调试页面使用HTTPS，请按照以下步骤操作
 在此之前，请确保您已使用`OpenSSL`生成一个有关于`localhost` `127.0.0.1` `::1`的自签证书，并安装到操作系统当中。
-##### 方法 1：使用 live-server-https 替代（推荐）
+### 方法 1：使用 live-server-https 替代（推荐）
 由于官方 `Live Server` 不支持 HTTPS，可以使用社区修改版 `live-server-https`
 
-###### 步骤 1：安装 `live-server-https`
+#### 步骤 1：安装 `live-server-https`
 在终端运行：
 ```bash
 npm install -g live-server-https
 ```
 * 在此之前，请确保您已安装`Node.js`
-###### 步骤2. 启动 HTTPS 服务器
+#### 步骤2. 启动 HTTPS 服务器
 在项目目录下运行：
 ```bash
 live-server-https --cert=localhost.crt --key=localhost.key --port=5500
