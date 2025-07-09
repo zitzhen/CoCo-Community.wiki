@@ -80,5 +80,9 @@ live-server-https --cert=localhost.crt --key=localhost.key --port=5500
 
 --port：端口（默认 5500，和原生 Live Server 一致）。
 
+示范命令：
+```bash
+live-server-https --cert=F:\TLS-SSL\本地\localhost.crt --key=F:\TLS-SSL\本地\localhost.key --port=5500
+```
 ---
 感谢您阅读此Wiki
