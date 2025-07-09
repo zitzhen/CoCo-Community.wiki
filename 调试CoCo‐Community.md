@@ -91,11 +91,11 @@ C:\Users\你的用户名\AppData\Roaming\npm
 ```
 如果环境变量后，还是提示找不到路径，请使用以下命令
 ```bash
-live-server-https --cert=localhost.crt --key=localhost.key --port=5500
+npx live-server-https --cert=localhost.crt --key=localhost.key --port=5500
 ```
 示范命令：
 ```bash
-live-server-https --cert="F:\TLS-SSL\本地\localhost.crt" --key="F:\TLS-SSL\本地\localhost.key" --port=5500
+npx live-server-https --cert="F:\TLS-SSL\本地\localhost.crt" --key="F:\TLS-SSL\本地\localhost.key" --port=5500
 ```
 ---
 感谢您阅读此Wiki
