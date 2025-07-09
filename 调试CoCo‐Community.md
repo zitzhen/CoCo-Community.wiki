@@ -82,7 +82,8 @@ live-server-https --cert=localhost.crt --key=localhost.key --port=5500
 
 示范命令：
 ```bash
-live-server-https --cert=F:\TLS-SSL\本地\localhost.crt --key=F:\TLS-SSL\本地\localhost.key --port=5500
+live-server-https --cert="F:\TLS-SSL\本地\localhost.crt" --key="F:\TLS-SSL\本地\localhost.key" --port=5500
 ```
+* 如果路径中包含中文，请使用英文双引号`""`进行包裹。
 ---
 感谢您阅读此Wiki
