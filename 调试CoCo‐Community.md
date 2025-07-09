@@ -58,7 +58,7 @@ python -m http.server
 ---
 
 ## 附加内容
-如果您需要在调试页面使用HTTPS，请按照以下步骤操作
+如果您需要在调试页面使用HTTPS，请按照以下步骤操作  
 在此之前，请确保您已使用`OpenSSL`生成一个有关于`localhost` `127.0.0.1` `::1`的自签证书，并安装到操作系统当中。
 ### 方法 1：使用 live-server-https 替代（推荐）
 由于官方 `Live Server` 不支持 HTTPS，可以使用社区修改版 `live-server-https`
@@ -85,5 +85,17 @@ live-server-https --cert=localhost.crt --key=localhost.key --port=5500
 live-server-https --cert="F:\TLS-SSL\本地\localhost.crt" --key="F:\TLS-SSL\本地\localhost.key" --port=5500
 ```
 * 如果路径中包含中文，请使用英文双引号`""`进行包裹。
+* 如果失败，请尝试将以下路径添加到环境变量
+```
+C:\Users\你的用户名\AppData\Roaming\npm
+```
+如果环境变量后，还是提示找不到路径，请使用以下命令
+```bash
+live-server-https --cert=localhost.crt --key=localhost.key --port=5500
+```
+示范命令：
+```bash
+live-server-https --cert="F:\TLS-SSL\本地\localhost.crt" --key="F:\TLS-SSL\本地\localhost.key" --port=5500
+```
 ---
 感谢您阅读此Wiki
