@@ -1,3 +1,6 @@
+>[!caution]
+>此Wiki自从CoCo-Community转为Vue技术栈后已过时。后续将出新Wiki。
+
 # 使用HTTPS调试CoCo-Community
 ## 1.准备步骤
 在调试之前，请确保您已经克隆仓库，使用官方连接或您的复刻连接
