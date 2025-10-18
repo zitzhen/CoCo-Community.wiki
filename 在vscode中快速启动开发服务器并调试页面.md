@@ -1,5 +1,5 @@
 在Vscode中，你可以选择以下方式调试CoCo-Community
-## 1. 运行开放服务器
+## 1. 运行开发服务器
 最简单的是使用：
 ```bash
 npm run dev
@@ -16,7 +16,8 @@ The CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troub
   ➜  Local:   https://localhost:5173/
   ➜  press h + enter to show help
 ```
-我们打开浏览器访问`https://localhost:5173/`科技开始调试。
+我们打开浏览器访问`https://localhost:5173/`
+你就可以看到他渲染的页面开始调试。
 ## 2.先难后方便的方法
 在vscode中，你可以配置`.vscode/launch.json`配置调试文件，这里推荐几个配置文件。
 ```json
@@ -70,4 +71,4 @@ The CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troub
     ]
 }
 ```
-之后，当您在vscode中按下F5/启动调试时，vscode将帮您启动开放服务器，
+之后，当您在vscode中按下F5/启动调试时，vscode将帮您启动开放服务器。
